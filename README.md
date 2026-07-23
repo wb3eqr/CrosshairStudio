@@ -21,10 +21,6 @@
   ![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-00D4FF?style=for-the-badge&labelColor=1A1A1A)
   ![License MIT](https://img.shields.io/badge/License-MIT-2DA44E?style=for-the-badge&labelColor=1A1A1A)
 
-  <br>
-
-  <img src="screenshot.png" alt="Crosshair Studio Screenshot" width="800" style="border-radius:16px;border:1px solid #262626;box-shadow:0 8px 32px rgba(0,0,0,.5)">
-
 </div>
 
 ---
