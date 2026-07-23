@@ -1,0 +1,14 @@
+<Window x:Class="CrosshairStudio.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Overlay" Height="300" Width="300"
+        WindowStyle="None" AllowsTransparency="True"
+        Background="Transparent" Topmost="True"
+        ShowInTaskbar="False"
+        WindowState="Maximized"
+        ResizeMode="NoResize"
+        Cursor="None">
+    <Border x:Name="OverlayContainer" Background="Transparent">
+        <Canvas x:Name="OverlayCanvas" />
+    </Border>
+</Window>
